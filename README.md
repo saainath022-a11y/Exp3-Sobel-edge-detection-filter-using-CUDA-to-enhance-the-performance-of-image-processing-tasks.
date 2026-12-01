@@ -1,9 +1,9 @@
 # Exp3-Sobel-edge-detection-filter-using-CUDA-to-enhance-the-performance-of-image-processing-tasks.
 <h3>AIM:</h3>
-<h3>SAAINATH B</h3>
-<h3>212225240127</h3>
+<h3>NAME :SAAINATH B</h3>
+<h3>REG NO:212225240127</h3>
 <h3>EX.NO 3</h3>
-<h3>DATE</h3>
+<h3>DATE: 1/12/26</h3>
 <h1> <align=center> Sobel edge detection filter using CUDA </h3>
   Implement Sobel edge detection filtern using GPU.</h3>
 Experiment Details:
